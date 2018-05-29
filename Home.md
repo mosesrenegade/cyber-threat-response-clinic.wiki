@@ -8,3 +8,4 @@ Q. Where can I find issues and fixes?
 A. Look in the [issues tab](https://www.github.com/mosesrenegade/cyber-threat-response-clinic/issues) here. 
 
 Q. Where can I find the roadmap? 
+A. Find it in the [Roadmap Page.](https://github.com/mosesrenegade/cyber-threat-response-clinic/wiki/Roadmap)
