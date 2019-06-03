@@ -46,4 +46,13 @@ We are missing User Stuff (User activity tracking).
   - Splunk thing?
 **- We should add Duo!**
   Duo Automation issue?
+  - Trust Endpoint may be the best way for our lab.
+
+CDC S6 "Compromised Endpoint":
+  - Contractor Laptop is hacked, vpn in... ISE does quarantine (Fire + ISE)
+Suggestions:
+
+CDC S7 "Centralized Defense":
+  - S1 - 6 but in Splunk or Q.
+
 
