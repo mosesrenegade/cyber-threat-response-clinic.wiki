@@ -36,5 +36,14 @@ Suggestion:
           : Add Cryptominig (CryptoJacking somewhere either in Smash and Grab or this module.
           : Modify the ransomware maybe following tactics from Mitre Att&ck. 
 
-
+CDC S5 "Insider Threat": 
+Currently stealthwatch only, 
+  - Ping, Pivot, and Exfil
+  - Host Lock Alarms
+We are missing User Stuff (User activity tracking).
+  - Can we add ISE?
+  - Can we add OSQuery?
+  - Splunk thing?
+**- We should add Duo!**
+  Duo Automation issue?
 
